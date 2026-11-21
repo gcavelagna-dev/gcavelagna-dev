@@ -47,14 +47,13 @@ I'm a Back-End student focused on Java and the architecture behind applications.
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48">
-  &nbsp;&nbsp;&nbsp;&nbsp;
+  
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="48" height="48">
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="48" height="48">
 </p>
 
-`Java` is my main language. `Spring Boot`, `PostgreSQL`, `MySQL`, `Git`, and `GitHub` are part of what I am studying and building with as I develop my Back-End skills.
+`Java` is my main language. `Spring Boot`, `PostgreSQL`, `Git`, and `GitHub` are part of what I am studying and building with as I develop my Back-End skills.
 
 ---
 
