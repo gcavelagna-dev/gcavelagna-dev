@@ -15,7 +15,7 @@ public class GCavelagnaDev {
     public static void main(String[] args) {
 
         System.out.println(
-            "O código resolve problemas; compreender o problema é o que torna o aprendizado duradouro."
+            "It’s not magic, it’s technology"
         );
 
     }
