@@ -1,55 +1,69 @@
-# gcavelagnaDev | Back-End Student
+# GCavelagnaDev
 
 ```java
 public class GCavelagnaDev {
-	String name = "Giovanni Cavelagna";
-	String role = "Back-End Student";
 
-	String[] stack = {
-		"Java",
-		"Spring Boot",
-		"PostgreSQL",
-		"Git",
-		"GitHub"
-	};
+    String name = "Giovanni Cavelagna";
+    String role = "Back-End Student";
 
-	public static void main(String[] args) {
-		System.out.println(
-			"It’s not magic, it’s technology."
-		);
-	}
+    String[] stack = {
+        "Java",
+        "Spring Boot",
+        "PostgreSQL"
+    };
+
+    public static void main(String[] args) {
+
+        System.out.println(
+            "O código resolve problemas; compreender o problema é o que torna o aprendizado duradouro."
+        );
+
+    }
 }
 ```
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="52" height="52">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" width="52" height="52">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="52" height="52">
+</p>
 
 ---
 
 ## About Me
 
-I am Giovanni Cavelagna, a Back-End student focused on Java and application architecture. I study REST APIs, object-oriented programming, business rules, SQL, and PostgreSQL through practical projects.
-
-I am also learning to structure applications with Spring Boot and to connect Java applications to PostgreSQL using JDBC and Maven.
+I'm a Back-End student focused on Java and the architecture behind applications. I'm interested in building APIs, understanding how data and business rules flow through a system, and strengthening my object-oriented programming skills through continuous practice.
 
 ---
 
 ## Technologies & Tools
 
-- Java
-- Spring Boot
-- PostgreSQL
-- Git
-- GitHub
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="48" height="48">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" width="48" height="48">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="48" height="48">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="48" height="48">
+</p>
+
+`Java` is my main language. `Spring Boot`, `PostgreSQL`, `Git`, and `GitHub` are part of what I am studying and building with as I develop my Back-End skills.
 
 ---
 
 ## Currently Exploring
 
-- Java application architecture
-- Object-oriented programming
+- Object-oriented programming and Java fundamentals
 - REST API development
-- Business rules and data flow
-- SQL and PostgreSQL with JDBC
-- Maven-based Java projects
 - Spring Boot
+- Relational database integration
+- SQL and PostgreSQL
 
 ---
 
@@ -57,15 +71,11 @@ I am also learning to structure applications with Spring Boot and to connect Jav
 
 ### [Loja-de-Sementes](https://github.com/gcavelagna-dev/Loja-de-Sementes)
 
-A Java application focused on object-oriented programming and inventory management for seeds. It practices inheritance, encapsulation, polymorphism, collections, enums, custom validations, and exceptions to organize the domain and its business rules.
+A Java application developed to practice object-oriented programming. The project uses inheritance, encapsulation, polymorphism, collections, enums, custom validations, and exceptions to organize seed inventory and business rules.
 
 ### [Exercise-PostgreSQL](https://github.com/gcavelagna-dev/Exercise-PostgreSQL)
 
 A Java exercise focused on establishing a PostgreSQL connection through JDBC and Maven.
-
-### Exercise-Spring-Hashs
-
-An API project under development with Spring Boot and Java.
 
 ---
 
