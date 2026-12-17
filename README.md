@@ -73,9 +73,19 @@ I'm a Back-End student focused on Java and the architecture behind applications.
 
 A Java application developed to practice object-oriented programming. The project uses inheritance, encapsulation, polymorphism, collections, enums, custom validations, and exceptions to organize seed inventory and business rules.
 
+### [Salary History and Role Management API](https://github.com/gcavelagna-dev/Salary-History-and-Role-Management-API)
+
+A REST API built with Java 17 and Spring Boot for managing employees, job roles, salary increases, and salary history. It demonstrates backend concepts including request validation, business rules, PostgreSQL persistence with Spring Data JPA, and salary-raise email notifications. The API also provides interactive documentation through Swagger UI.
+
+The API powers the [Salary History Dashboard](https://github.com/gcavelagna-dev/Front-End-API-Salary-History), a React and Vite application for managing employee records, searching and grouping employees by role, and applying salary increases. The front end handles the interface, while the API owns validation, calculations, persistence, and notifications.
+
+Both projects are study projects that run locally and are not deployed. The complete application requires starting the front end and API alongside a configured PostgreSQL database; local SMTP testing is optional.
+
 ### [Exercise-PostgreSQL](https://github.com/gcavelagna-dev/Exercise-PostgreSQL)
 
-A Java exercise focused on establishing a PostgreSQL connection through JDBC and Maven.
+A practical Java 17 and PostgreSQL integration exercise using JDBC, Maven, and the PostgreSQL JDBC driver, without frameworks such as Spring or Hibernate. A small command-line program uses the DAO pattern to separate data access from application logic and demonstrates creating, finding, and updating customer records.
+
+The project practices direct database connections, parameterized SQL with `PreparedStatement`, configuration through a properties file, automatic resource cleanup, and custom exception handling. It is a standalone program launched from a `main` method—not a REST API or web application.
 
 ---
 
